@@ -53,3 +53,4 @@
 # TODO Potential adds
 1. Poetry
 2. UV
+3. sudo kill -15 $(ps aux | grep corebrightness | awk 'NR==1{print $2}')
